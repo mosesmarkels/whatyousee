@@ -1,0 +1,178 @@
+{
+  "startNode": "intro",
+  "nodes": {
+    "intro": {
+      "src": "clips/intro.mp4",
+      "choices": [
+        {
+          "prompt": "Is this about Public Safety or Personal Freedoms?",
+          "options": [
+            { "text": "Public Safety", "next": "control_path" },
+            { "text": "Personal Freedoms", "next": "freedom_path" }
+          ]
+        }
+      ]
+    },
+
+    "control_path": {
+      "src": "clips/l1_control_calm.mp4",
+      "choices": [
+        {
+          "prompt": "Agree or Disagree?",
+          "options": [
+            { "text": "Agree", "next": "control_strict" },
+            { "text": "Disagree", "next": "control_moderate" }
+          ]
+        }
+      ]
+    },
+
+    "freedom_path": {
+      "src": "clips/l1_rights_calm.mp4",
+      "choices": [
+        {
+          "prompt": "Agree or Disagree?",
+          "options": [
+            { "text": "Agree", "next": "freedom_rights" },
+            { "text": "Disagree", "next": "freedom_safety" }
+          ]
+        }
+      ]
+    },
+
+    "control_strict": {
+      "src": "clips/control_2a.mp4",
+      "choices": [
+        {
+          "prompt": "Agree or Disagree?",
+          "options": [
+            { "text": "Agree", "next": "control_3a" },
+            { "text": "Disagree", "next": "control_3b" }
+          ]
+        }
+      ]
+    },
+
+    "control_moderate": {
+      "src": "clips/control_2b.mp4",
+      "choices": [
+        {
+          "prompt": "Agree or Disagree?",
+          "options": [
+            { "text": "Agree", "next": "control_3b" },
+            { "text": "Disagree", "next": "control_3b" }
+          ]
+        }
+      ]
+    },
+
+    "freedom_rights": {
+      "src": "clips/control_2b.mp4",
+      "choices": [
+        {
+          "prompt": "Agree or Disagree?",
+          "options": [
+            { "text": "Agree", "next": "control_3b" },
+            { "text": "Disagree", "next": "control_3b" }
+          ]
+        }
+      ]
+    },
+
+    "freedom_safety": {
+      "src": "clips/control_2a.mp4",
+      "choices": [
+        {
+          "prompt": "Agree or Disagree?",
+          "options": [
+            { "text": "Agree", "next": "control_3a" },
+            { "text": "Disagree", "next": "control_3b" }
+          ]
+        }
+      ]
+    },
+
+    "control_3a": {
+      "src": "clips/control_3a.mp4",
+      "choices": [
+        {
+          "prompt": "Agree or Disagree?",
+          "options": [
+            { "text": "Agree", "next": "control_3_5a" },
+            { "text": "Disagree", "next": "control_3_5b" }
+          ]
+        }
+      ]
+    },
+
+    "control_3b": {
+      "src": "clips/control_3b.mp4",
+      "choices": [
+        {
+          "prompt": "Agree or Disagree?",
+          "options": [
+            { "text": "Agree", "next": "control_3_5b" },
+            { "text": "Disagree", "next": "control_3_5a" }
+          ]
+        }
+      ]
+    },
+
+    "control_3_5a": {
+      "src": "clips/control_3_5a.mp4",
+      "choices": [
+        {
+          "prompt": "Agree or Disagree?",
+          "options": [
+            { "text": "Agree", "next": "control_4a" },
+            { "text": "Disagree", "next": "control_4b" }
+          ]
+        }
+      ]
+    },
+
+    "control_3_5b": {
+      "src": "clips/control_3_5b.mp4",
+      "choices": [
+        {
+          "prompt": "Agree or Disagree?",
+          "options": [
+            { "text": "Agree", "next": "control_4b" },
+            { "text": "Disagree", "next": "control_4a" }
+          ]
+        }
+      ]
+    },
+
+    "control_4a": {
+      "src": "clips/control_4a.mp4",
+      "choices": [
+        {
+          "prompt": "What do you think you just watched?",
+          "options": [
+            { "text": "A conversation about gun control", "next": "final_reveal" },
+            { "text": "Just a series of clips", "next": "final_reveal" }
+          ]
+        }
+      ]
+    },
+
+    "control_4b": {
+      "src": "clips/control_4b.mp4",
+      "choices": [
+        {
+          "prompt": "What do you think you just watched?",
+          "options": [
+            { "text": "A conversation about gun control", "next": "final_reveal" },
+            { "text": "Just a series of clips", "next": "final_reveal" }
+          ]
+        }
+      ]
+    },
+
+    "final_reveal": {
+      "src": "clips/final_reveal.mp4",
+      "choices": []
+    }
+  }
+}
